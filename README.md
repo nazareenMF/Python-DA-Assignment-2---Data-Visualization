@@ -1,4 +1,4 @@
-### Taxi Data Visualization Analysis
+### Taxis Data Visualization Analysis
 ## Project Overview
 
 This project explores the Seaborn Taxis dataset using Python. It focuses on inspecting the data, handling missing values, and creating visualizations to understand taxi trips, fares, tips, distances, payment methods, and pickup locations.
